@@ -28,9 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your Frontend Mentor solution URL here]
-- Live Site URL: [Add your live site URL here (GitHub Pages / Vercel)]
-
+- Solution URL: [Github Repository](https://github.com/PJ-impact/BPC)
+- Live Site URL: [Vercel Deployment](https://blog-preview-card-wine-three.vercel.app/)
 ## My process
 
 ### Built with
